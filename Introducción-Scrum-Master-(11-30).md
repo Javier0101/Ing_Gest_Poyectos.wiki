@@ -1,5 +1,9 @@
 # Resumen 
 ## Agilidad
+
+Existen dos tipos de gestiones principales para que sean empleadas en la realización de un proyecto. Una es la gestión predictiva, que fue creada a partir de la Revolución Industrial, y que se centra en cumplir con la fecha establecida y con las funcionalidades planeadas. La otra es la gestión ágil, que está enfocada en la creación de un producto que se pueda mostrar rápidamente al cliente y a partir del cual se van haciendo cambios hasta lograr el producto final. Hay personas que son muy defensoras de cada tipo de gestión, aunque lo cierto es que cada una tiene sus ventajas y sus inconvenientes.
+
+
 ## El manifiesto Ágil
 
 El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria, pero su relevancia debe ser menor que la del producto además la documentación detallada facilita transmitir información entre las personas implicadas en el proyecto, por ello siempre se debe reducir al máximo
