@@ -11,7 +11,6 @@ A través de este trabajo, hemos aprendido a valorar:
 **•	Individuos e interacciones sobre procesos y herramientas**
 
 
-	D
 
 
 **•	Software funcionando sobre documentación extensiva**
