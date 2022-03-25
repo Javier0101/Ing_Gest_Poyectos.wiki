@@ -42,6 +42,7 @@ en la que ambos equipos, agazapados y atenazados entre sí, empujan para obtener
 balón sin tocarlo con la mano.
 
 **Gestión predictiva:** un tipo de gestión que se centra en garantizar el cumplimiento de agendas y presupuestos.
+
 **Gestión ágil:** forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
 
 # Gráficos y diagramas
