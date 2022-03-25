@@ -7,6 +7,7 @@ El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria
 ## Diferenciando prácticas de principios y valores
 
 # Conceptos y términos
+Trabajo concurrente o secuencial: El trabajo secuencial divide el trabajo en fases. Una fase nueva comienza cuando se termina la anterior. Trabajar de forma concurrente significa solapar en el tiempo las diferentes fases.
 
 # Gráficos y diagramas
 
@@ -14,6 +15,3 @@ El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria
 ¿Cómo puede ser el **desarrollo** de un proyecto?
 - De forma completa: la descripción del proyecto puede ser completa y detallada, se organizan tareas de trabajo que se deben completar.
 - De forma Incremetal: no hay una descripción al inicio. A su vez se busca un desarrollo continuo y iterativo que emplea distintas tecnicas de tiempo prefijado, para conseguir un proyecto entregable y listo para su uso.
-
-¿Á que se conoce como trabajo concurrente o secuencial?
-El trabajo secuencial divide el trabajo en fases. Una fase nueva comienza cuando se termina la anterior. Trabajar de forma concurrente significa solapar en el tiempo las diferentes fases.
