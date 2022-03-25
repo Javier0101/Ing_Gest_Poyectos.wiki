@@ -2,6 +2,9 @@
 ## Agilidad
 ## El manifiesto Ágil
 
+El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria, pero su relevancia debe ser menor que la del producto además la documentación detallada facilita transmitir información entre las personas implicadas en el proyecto, por ello siempre se debe reducir al máximo
+
+
 ## Desmontando la gestión de proyectos
 El **desarrollo** de un proyecto puede ser de forma completa o incremental:
 - Completa: la descripción del proyecto puede ser completa y detallada, se organizan tareas de trabajo que se deben completar.
