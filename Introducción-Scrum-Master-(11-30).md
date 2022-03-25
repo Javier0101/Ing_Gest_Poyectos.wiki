@@ -23,6 +23,11 @@ se empezaron a aplicar también a la industria del software.
 
 
 ## Diferenciando prácticas de principios y valores
+Un Scrum se caracteriza por:
+- Utiliza una estrategia de desarrollo incremental.
+- Solapa las diferentes fases del desarrollo.
+• La calidad se basa en el conocimiento tácito de las personas y su creatividad.
+• Trabajo en equipos autónomos y autogestionados, que comparten su conocimiento y aprenden juntos.
 
 # Conceptos y términos
 
