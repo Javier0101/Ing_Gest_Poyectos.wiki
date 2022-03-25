@@ -7,7 +7,10 @@ El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria
 ## Diferenciando prácticas de principios y valores
 
 # Conceptos y términos
-Trabajo concurrente o secuencial: El trabajo secuencial divide el trabajo en fases. Una fase nueva comienza cuando se termina la anterior. Trabajar de forma concurrente significa solapar en el tiempo las diferentes fases.
+
+**Trabajo concurrente o secuencial:** El trabajo secuencial divide el trabajo en fases. Una fase nueva comienza cuando se termina la anterior. Trabajar de forma concurrente significa solapar en el tiempo las diferentes fases.
+
+**La ingeniería secuencial** o gestión predictiva, tiene como objetivo ofrecer resultados predecibles. Un proyecto exitoso desarrollará el producto previsto sin exceder el plazo ni los recursos. El tipo de desarrollo de la gestión predictiva es completo.
 
 # Gráficos y diagramas
 ![image](https://user-images.githubusercontent.com/100957157/160178048-014f079c-6d83-40e2-86fc-55fe8f6a2cb4.png)
