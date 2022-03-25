@@ -10,6 +10,7 @@ El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria
 Trabajo concurrente o secuencial: El trabajo secuencial divide el trabajo en fases. Una fase nueva comienza cuando se termina la anterior. Trabajar de forma concurrente significa solapar en el tiempo las diferentes fases.
 
 # Gráficos y diagramas
+![image](https://user-images.githubusercontent.com/100957157/160178048-014f079c-6d83-40e2-86fc-55fe8f6a2cb4.png)
 
 # Preguntas de comprensión
 ¿Cómo puede ser el **desarrollo** de un proyecto?
