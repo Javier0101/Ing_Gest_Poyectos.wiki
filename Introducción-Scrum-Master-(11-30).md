@@ -11,6 +11,9 @@ Trabajo concurrente o secuencial: El trabajo secuencial divide el trabajo en fas
 
 # Gráficos y diagramas
 ![image](https://user-images.githubusercontent.com/100957157/160178048-014f079c-6d83-40e2-86fc-55fe8f6a2cb4.png)
+A partir de este diagrama comprendemos los tres conceptos y los dos modelos de gestión de proyectos.
+• Los tres primeros son: desarrollo, trabajo y conocimiento.
+• Los modelos, que ya han sido mencionados a lo largo del manual, son: gestión predictiva y gestión evolutiva.
 
 # Preguntas de comprensión
 ¿Cómo puede ser el **desarrollo** de un proyecto?
