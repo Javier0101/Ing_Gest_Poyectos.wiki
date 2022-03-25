@@ -6,7 +6,21 @@ Existen dos tipos de gestiones principales para que sean empleadas en la realiza
 
 ## El manifiesto Ágil
 
+A través de este trabajo, hemos aprendido a valorar:
+**•	Individuos e interacciones sobre procesos y herramientas**
+	D
+**•	Software funcionando sobre documentación extensiva**
 El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria, pero su relevancia debe ser menor que la del producto además la documentación detallada facilita transmitir información entre las personas implicadas en el proyecto, por ello siempre se debe reducir al máximo
+**•	Colaboración con el cliente sobre negociación contractual**
+
+**•	Respuesta ante el cambio sobre seguir un plan**
+
+El manifiesto ágil consta de 12 principios: que son por ejemplo satisfacer al cliente mediante la entrega temprana, trabajar juntos de forma cotidiana durante todo el proyecto cara a cara. También es importante el desarrollo sostenible, la simplicidad y la perfección.
+
+El origen de scrum : Equipos autónomos y autogestionados y con una estrategia de desarrollo incremental , basa la calidad del resultado en el conocimiento tácito de las personas y su creatividad y Solapar las diferentes fases del desarrollo en vez de en forma de cascada
+Esta forma de trabajo surgió en empresas de productos tecnológicos y después 
+se empezaron a aplicar también a la industria del software.
+
 
 ## Diferenciando prácticas de principios y valores
 
@@ -15,6 +29,13 @@ El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria
 **Trabajo concurrente o secuencial:** El trabajo secuencial divide el trabajo en fases. Una fase nueva comienza cuando se termina la anterior. Trabajar de forma concurrente significa solapar en el tiempo las diferentes fases.
 
 **La ingeniería secuencial** o gestión predictiva, tiene como objetivo ofrecer resultados predecibles. Un proyecto exitoso desarrollará el producto previsto sin exceder el plazo ni los recursos. El tipo de desarrollo de la gestión predictiva es completo.
+
+**Documentación:** es la ciencia que consiste en documentar, y se encuentra identificada por el procesamiento de información que otorgará datos específicos sobre un tema determinado; de acuerdo a esto puede identificarse como una técnica instrumental y auxiliar, para lograr informar a numerosas personas sobre un tema
+**Scrum:** El origen de la palabra se encuentra en un ámbito muy alejado del de la gestión de
+proyectos: en el deporte. En rugby, «scrum» es el término que define a la formación
+en la que ambos equipos, agazapados y atenazados entre sí, empujan para obtener el
+balón sin tocarlo con la mano.
+
 
 # Gráficos y diagramas
 ![image](https://user-images.githubusercontent.com/100957157/160178048-014f079c-6d83-40e2-86fc-55fe8f6a2cb4.png)
@@ -30,3 +51,7 @@ En el anterior diagrama podemos comprender como podemos organizar tareas, sprint
 ¿Cómo puede ser el **desarrollo** de un proyecto?
 - De forma completa: la descripción del proyecto puede ser completa y detallada, se organizan tareas de trabajo que se deben completar.
 - De forma Incremetal: no hay una descripción al inicio. A su vez se busca un desarrollo continuo y iterativo que emplea distintas tecnicas de tiempo prefijado, para conseguir un proyecto entregable y listo para su uso.
+
+¿Cómo de importante es la **documentación**?
+La documentación debe evitar lo innecesario y debe ser muy detallada para que así las persons que trabajan en ellos puedan entenderlo bien
+
