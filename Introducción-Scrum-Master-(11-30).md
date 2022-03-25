@@ -7,15 +7,29 @@ Existen dos tipos de gestiones principales para que sean empleadas en la realiza
 ## El manifiesto Ágil
 
 A través de este trabajo, hemos aprendido a valorar:
+
 **•	Individuos e interacciones sobre procesos y herramientas**
+
+
 	D
+
+
 **•	Software funcionando sobre documentación extensiva**
+
+
 El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria, pero su relevancia debe ser menor que la del producto además la documentación detallada facilita transmitir información entre las personas implicadas en el proyecto, por ello siempre se debe reducir al máximo
+
+
 **•	Colaboración con el cliente sobre negociación contractual**
+
+
 
 **•	Respuesta ante el cambio sobre seguir un plan**
 
+
+
 El manifiesto ágil consta de 12 principios: que son por ejemplo satisfacer al cliente mediante la entrega temprana, trabajar juntos de forma cotidiana durante todo el proyecto cara a cara. También es importante el desarrollo sostenible, la simplicidad y la perfección.
+
 
 El origen de scrum : Equipos autónomos y autogestionados y con una estrategia de desarrollo incremental , basa la calidad del resultado en el conocimiento tácito de las personas y su creatividad y Solapar las diferentes fases del desarrollo en vez de en forma de cascada
 Esta forma de trabajo surgió en empresas de productos tecnológicos y después 
@@ -36,6 +50,7 @@ Un Scrum se caracteriza por:
 **La ingeniería secuencial** o gestión predictiva, tiene como objetivo ofrecer resultados predecibles. Un proyecto exitoso desarrollará el producto previsto sin exceder el plazo ni los recursos. El tipo de desarrollo de la gestión predictiva es completo.
 
 **Documentación:** es la ciencia que consiste en documentar, y se encuentra identificada por el procesamiento de información que otorgará datos específicos sobre un tema determinado; de acuerdo a esto puede identificarse como una técnica instrumental y auxiliar, para lograr informar a numerosas personas sobre un tema
+
 **Scrum:** El origen de la palabra se encuentra en un ámbito muy alejado del de la gestión de
 proyectos: en el deporte. En rugby, «scrum» es el término que define a la formación
 en la que ambos equipos, agazapados y atenazados entre sí, empujan para obtener el
@@ -61,5 +76,6 @@ En el anterior diagrama podemos comprender como podemos organizar tareas, sprint
 - De forma Incremetal: no hay una descripción al inicio. A su vez se busca un desarrollo continuo y iterativo que emplea distintas tecnicas de tiempo prefijado, para conseguir un proyecto entregable y listo para su uso.
 
 ¿Cómo de importante es la **documentación**?
+
 La documentación debe evitar lo innecesario y debe ser muy detallada para que así las persons que trabajan en ellos puedan entenderlo bien
 
