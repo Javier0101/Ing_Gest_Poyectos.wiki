@@ -78,3 +78,7 @@ En el anterior diagrama podemos comprender como podemos organizar tareas, sprint
 
 La documentación debe evitar lo innecesario y debe ser muy detallada para que así las persons que trabajan en ellos puedan entenderlo bien
 
+
+¿El éxito en los proyectos siempre está relacionado con el cumplimiento de fechas, costes, etc?
+No, en la práctica puede verse que a veces los criterios del éxito no son siempre el cumplimiento de fechas, costes y funcionalidades preestablecidas. Por otra parte, también se cuestiona si en el desarrollo de software, como en otros trabajos basados en el conocimiento, se puede producir con patrones de procesos industriales.
+
