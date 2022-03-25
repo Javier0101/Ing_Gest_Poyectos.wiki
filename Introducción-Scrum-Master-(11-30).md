@@ -22,6 +22,9 @@ A partir de este diagrama comprendemos los tres conceptos y los dos modelos de g
 - Los tres primeros son: desarrollo, trabajo y conocimiento.
 - Los modelos, que ya han sido mencionados a lo largo del manual, son: gestión predictiva y gestión evolutiva.
 
+![image](https://user-images.githubusercontent.com/100957157/160178988-e8e85de8-8efb-41f1-aa06-58dcd192f4ea.png)
+En el anterior diagrama podemos comprender como podemos organizar tareas, sprint para la gestión de proyectos.
+
 # Preguntas de comprensión
 ¿Cómo puede ser el **desarrollo** de un proyecto?
 - De forma completa: la descripción del proyecto puede ser completa y detallada, se organizan tareas de trabajo que se deben completar.
