@@ -24,6 +24,6 @@ Por otro lado, los valores pueden clasificarse en:
 
 # Preguntas
 
-1.¿Es bueno utilizar el mismo método de realización en todos y cada uno de los trabajos de una entidad o empresa?
+1.  ¿Es bueno utilizar el mismo método de realización en todos y cada uno de los trabajos de una entidad o empresa?
 - No, como hemos visto, los métodos de trabajo deben estar en continua mejora, cuestionando su efectividad y siendo adaptados y modificados
-2. ¿?
+2.  ¿?
