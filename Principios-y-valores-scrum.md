@@ -19,7 +19,20 @@ Por otro lado, los valores pueden clasificarse en:
 
 
 # Conceptos
-** Asertividad:* * 
+**Modelos de gestión:** técnicas que facilitan el desarrollo de ciertos principios de trabajo y valores de la organización, sin los cuales no se realizaría el a ni se llagaría a los objetivos establecidos
+
+**Flexibilidad:** capacidad para adaptarse con facilidad a las diversas circunstancias o para acomodar las normas a las distintas situaciones o necesidades; es decir, permite adaptar los conocimientos aprendidos a la realidad de cada empresa y proyecto
+
+**Soporte directivo:** implica que la gerencia de la empresa tenga una cultura afín, que dicha cultura esté implicada y que apoye a las personas con formación y recursos suficientes.
+
+**Scrum master**: consiste en agrupar la responsabilidad del funcionamiento de scrum en el rol de scrum master, con la finalidad de que este último sea quien garantice que el marco scrum funcione, estableciendo las reuniones de scrum diarias y gestionando la resolución de impedimentos identificados en éstas, para mantener el avance del equipo.
+
+**Gráfico de producto o burn up:** herramienta de planificación propia del propietario del producto. Representa la evolución previsible en función de la
+velocidad del equipo. Se suelen hacer tres estimaciones: pesimista, realista y
+optimista.
+
+**Técnicas a prueba de errores:** técnicas que consisten en aplicar modos de trabajo que impiden la producción de errores
+
 
 # Gráficos
 
