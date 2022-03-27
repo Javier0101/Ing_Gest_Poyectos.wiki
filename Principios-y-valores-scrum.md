@@ -1,4 +1,21 @@
 # Resumen
+Los principios se dividen en:
+-	Entrega de valor: se necesita dar valor al cliente que participa y colabora con el equipo mediante la comprensión y entendimiento de su propia visión.
+-	Mejora continua: esfuerzo autocrítico para reflexionar sobre los métodos de trabajo, cuestionando su efectividad.
+-	Desarrollo iterativo e incremental: el producto final de construye a partir de un “plan” inicial al que se le van añadiendo incrementos.
+-	Ritmo de trabajo sostenible: alcanzar un ritmo de trabajo óptimo y sin pérdidas de tiempo.
+-	Atención continua a la excelencia: emplear técnicas que garanticen la calidad del producto y permitan detectar errores con antelación.
+-	Operativa visible: compartición de la información de manera clara y sencilla para facilitar la colaboración de todo el equipo.
+-	Cadencia y sincronización global: predecir la frecuencia de reuniones y fechas de entrega cuando se trabaja con varios equipos a la vez.
+-	Personas sobre procesos: la calidad del producto viene dada por la inteligencia colectiva del equipo.
+Por otro lado, los valores pueden clasificarse en:
+-	Asertividad
+-	Valoración del talento 
+-	Claridad
+-	Confianza
+-	Estructura desjerarquizada
+-	Propósito común
+
 
 # Conceptos
 
