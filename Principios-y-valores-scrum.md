@@ -51,8 +51,8 @@ Es frecuente añadir una carta con un símbolo de duda o interrogación para ind
 **Estimación sin puntos de historia**
 Este tipo de estimación ha recibido críticas por la tendencia a malinterpretar su función. Cuando se usan para medir la velocidad de varios equipos en una empresa, por ejemplo, pueden causar tensiones. Los puntos de historia no son una buena medida de productividad: son relativos y dependen del contexto de cada equipo. Un número mayor de puntos no implica mayor esfuerzo ni calidad.
 Por lo que este modelo presenta una serie de alternativas para poder estimar evitando estos problemas:
-> Tallas de camiseta: un sistema de estimación intuitivo y que mantiene cierto nivel de detalle, en el que se indica en la historia si su tamaño es XS, S, M, L, o XL.
-> Ricitos de Oro: usar sólo tres medidas para las historias: demasiado grande,
+* Tallas de camiseta: un sistema de estimación intuitivo y que mantiene cierto nivel de detalle, en el que se indica en la historia si su tamaño es XS, S, M, L, o XL.
+* Ricitos de Oro: usar sólo tres medidas para las historias: demasiado grande,
 demasiado pequeño, o tamaño adecuado
 
 **Estimación en la pared**
@@ -61,9 +61,9 @@ Se basa en gestión visual, situando sobre una pared notas adhesivas con las dif
 **Kanban**
 Técnica para gestionar, de forma visual, un flujo continuo de avance; es decir, un flujo sin dividir el trabajo en sprints de duración predeterminada; de tal forma que el equipo anota las tareas y las posiciona sobre un tablero, donde su ubicación determinan su estado (los más habituales son pendiente, en curso y terminado)
 Representarlo en tablero ayuda a 
-> gestionar de manera clara y visual
-> mantener el ritmo de trabajo 
-> compartir información entre el equipo.
+* gestionar de manera clara y visual
+* mantener el ritmo de trabajo 
+* compartir información entre el equipo.
  
 **Diagramas espina de pez**
 Representa las relaciones causa-efecto que actúan sobre un problema a analizar.
