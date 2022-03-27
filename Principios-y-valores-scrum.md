@@ -10,7 +10,7 @@ Los principios se dividen en:
 -	Personas sobre procesos: la calidad del producto viene dada por la inteligencia colectiva del equipo.
 
 Por otro lado, los valores pueden clasificarse en:
--	Asertividad
+-	Asertividad 
 -	Valoración del talento 
 -	Claridad
 -	Confianza
