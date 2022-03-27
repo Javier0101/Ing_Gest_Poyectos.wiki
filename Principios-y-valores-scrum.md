@@ -80,7 +80,8 @@ Tras identificar el problema, que es el eje central del diagrama, se enumeran en
 **Diagramas de árbol**
 
 Se suelen utilizar para alcanzar conclusiones positivas desde el análisis de una situación problemática.
-![](C:\Users\Paula\Desktop\2º ingenieria\software)
+![arbol](https://user-images.githubusercontent.com/102177720/160282073-88b947fe-a832-4d69-acc4-69bd38f0058f.png)
+
 
 # Preguntas
 
