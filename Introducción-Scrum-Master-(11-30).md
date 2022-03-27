@@ -70,15 +70,16 @@ A partir de este diagrama comprendemos los tres conceptos y los dos modelos de g
 En el anterior diagrama podemos comprender como podemos organizar tareas, sprint para la gestión de proyectos.
 
 # Preguntas de comprensión
-¿Cómo puede ser el **desarrollo** de un proyecto?
-- De forma completa: la descripción del proyecto puede ser completa y detallada, se organizan tareas de trabajo que se deben completar.
-- De forma Incremetal: no hay una descripción al inicio. A su vez se busca un desarrollo continuo y iterativo que emplea distintas tecnicas de tiempo prefijado, para conseguir un proyecto entregable y listo para su uso.
+1.¿Cómo puede ser el **desarrollo** de un proyecto?
+* De forma completa: la descripción del proyecto puede ser completa y detallada, se organizan tareas de trabajo que se deben completar.
+* De forma Incremetal: no hay una descripción al inicio. A su vez se busca un desarrollo continuo y iterativo que emplea distintas tecnicas de tiempo prefijado, para conseguir un proyecto entregable y listo para su uso.
 
-¿Cómo de importante es la **documentación**?
+2.¿Cómo de importante es la **documentación**?
 
-La documentación debe evitar lo innecesario y debe ser muy detallada para que así las persons que trabajan en ellos puedan entenderlo bien
+* La documentación debe evitar lo innecesario y debe ser muy detallada para que así las persons que trabajan en ellos puedan entenderlo bien
 
 
-¿El éxito en los proyectos siempre está relacionado con el cumplimiento de fechas, costes, etc?
-No, en la práctica puede verse que a veces los criterios del éxito no son siempre el cumplimiento de fechas, costes y funcionalidades preestablecidas. Por otra parte, también se cuestiona si en el desarrollo de software, como en otros trabajos basados en el conocimiento, se puede producir con patrones de procesos industriales.
+3.¿El éxito en los proyectos siempre está relacionado con el cumplimiento de fechas, costes, etc?
+
+* No, en la práctica puede verse que a veces los criterios del éxito no son siempre el cumplimiento de fechas, costes y funcionalidades preestablecidas. Por otra parte, también se cuestiona si en el desarrollo de software, como en otros trabajos basados en el conocimiento, se puede producir con patrones de procesos industriales.
 
