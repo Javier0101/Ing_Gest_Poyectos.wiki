@@ -19,7 +19,7 @@ Por otro lado, los valores pueden clasificarse en:
 
 
 # Conceptos
-* 
+* #Asertividad
 
 # Gráficos
 
