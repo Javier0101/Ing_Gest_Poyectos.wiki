@@ -65,6 +65,7 @@ Representarlo en tablero ayuda a
 * gestionar de manera clara y visual
 * mantener el ritmo de trabajo 
 * compartir información entre el equipo.
+
 ![kanban](https://user-images.githubusercontent.com/102177720/160282173-50b7d69c-da31-4e63-95fa-44444f7f89bb.png)
 
 
