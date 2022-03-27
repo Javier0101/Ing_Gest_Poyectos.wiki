@@ -37,21 +37,18 @@ velocidad del equipo. Se suelen hacer tres estimaciones: pesimista, realista y o
 
 # Gráficos
 **Gráfico burn down o de avance**
-
 Los desarrolladores lo actualizan, durante el sprint, a ser posible a diario, para monitorizar el ritmo de avance.
 * En el eje Y representa los puntos de trabajo que aún faltan por realizar.
 * En el eje X representa los días del sprint.
 
 
 **Estimación de póquer**
-
 Modelo de planificación que se utiliza para conducir las reuniones en las que se estima el esfuerzo y la duración de las tareas. 
 Hay en ocasiones que tú piensas que una tarea puede ser de estimación 7, sin embargo, puede ser que pueda realizarse tanto en estimación 6 o 8, por lo que no es un valor fijo e inamovible.
 Es frecuente añadir una carta con un símbolo de duda o interrogación para indicar que, por las razones que sean, no se puede precisar una estimación. También es posible incluir otra carta con alguna imagen alusiva para indicar que se necesita un descanso. El símbolo de infinito se saca cuando la tarea excede el máximo esfuerzo estimable, para indicar que debería dividirse en unidades más pequeñas.
-
+![estigmación poquer](https://user-images.githubusercontent.com/102177720/160282131-67922e53-7e04-42c9-a9fc-8638b4f9a270.png)
 
 **Estimación sin puntos de historia**
-
 Este tipo de estimación ha recibido críticas por la tendencia a malinterpretar su función. Cuando se usan para medir la velocidad de varios equipos en una empresa, por ejemplo, pueden causar tensiones. Los puntos de historia no son una buena medida de productividad: son relativos y dependen del contexto de cada equipo. Un número mayor de puntos no implica mayor esfuerzo ni calidad.
 Por lo que este modelo presenta una serie de alternativas para poder estimar evitando estos problemas:
 * Tallas de camiseta: un sistema de estimación intuitivo y que mantiene cierto nivel de detalle, en el que se indica en la historia si su tamaño es XS, S, M, L, o XL.
@@ -60,22 +57,22 @@ demasiado pequeño, o tamaño adecuado
 
 
 **Estimación en la pared**
-
 Se basa en gestión visual, situando sobre una pared notas adhesivas con las diferentes historias. Los desarrolladores determinan la posición horizontal de cada nota según el tamaño de la historia: a la izquierda las menores, a la derecha las mayores. El propietario del producto determina la posición vertical, en función de la prioridad: a más alta, mayor prioridad.
 
 **Kanban**
-
 Técnica para gestionar, de forma visual, un flujo continuo de avance; es decir, un flujo sin dividir el trabajo en sprints de duración predeterminada; de tal forma que el equipo anota las tareas y las posiciona sobre un tablero, donde su ubicación determinan su estado (los más habituales son pendiente, en curso y terminado)
 Representarlo en tablero ayuda a 
 * gestionar de manera clara y visual
 * mantener el ritmo de trabajo 
 * compartir información entre el equipo.
- 
-**Diagramas espina de pez**
+![kanban](https://user-images.githubusercontent.com/102177720/160282173-50b7d69c-da31-4e63-95fa-44444f7f89bb.png)
 
+
+**Diagramas espina de pez**
 Representa las relaciones causa-efecto que actúan sobre un problema a analizar.
 Tras identificar el problema, que es el eje central del diagrama, se enumeran en torno a él posibles causas y sub causas que lo expliquen.
- 
+![espina de pez](https://user-images.githubusercontent.com/102177720/160282187-6a338ebe-d942-4e75-8154-2f04d946d832.png)
+
 
 **Diagramas de árbol**
 
