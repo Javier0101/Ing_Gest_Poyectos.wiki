@@ -8,6 +8,7 @@ Los principios se dividen en:
 -	Operativa visible: compartición de la información de manera clara y sencilla para facilitar la colaboración de todo el equipo.
 -	Cadencia y sincronización global: predecir la frecuencia de reuniones y fechas de entrega cuando se trabaja con varios equipos a la vez.
 -	Personas sobre procesos: la calidad del producto viene dada por la inteligencia colectiva del equipo.
+
 Por otro lado, los valores pueden clasificarse en:
 -	Asertividad
 -	Valoración del talento 
