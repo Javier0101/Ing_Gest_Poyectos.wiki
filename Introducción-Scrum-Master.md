@@ -10,7 +10,7 @@ A través de este trabajo, hemos aprendido a valorar:
 
 **•	Individuos e interacciones sobre procesos y herramientas**
 
-
+Es el más importante y está basado en que hay tareas que requieren talento y necesitan personas motivadas que lo aporten. Se persigue que los procesos son sólo una ayuda; un soporte para guiar el trabajo.
 
 
 **•	Software funcionando sobre documentación extensiva**
@@ -21,10 +21,15 @@ El Manifiesto Ágil no considera inútil la documentación: sólo la innecesaria
 
 **•	Colaboración con el cliente sobre negociación contractual**
 
+El objetivo de un proyecto es proporcionar de forma continua el mayor valor
+posible al producto. Es más eficiente tomar feedback directo a la vez que se desarrolla el producto, y en consecuencia redefinir y mejorar los requisitos de las partes que quedan.
+El cliente debe acompañar al equipo durante el proceso. Debe haber una buena relación entre cliente y equipo.
 
 
 **•	Respuesta ante el cambio sobre seguir un plan**
 
+Los principales valores de la gestión ágil son la anticipación y la adaptación.
+Resulta mucho más valiosa la capacidad de respuesta que la de seguimiento y aseguramiento de planes.
 
 
 El manifiesto ágil consta de 12 principios: que son por ejemplo satisfacer al cliente mediante la entrega temprana, trabajar juntos de forma cotidiana durante todo el proyecto cara a cara. También es importante el desarrollo sostenible, la simplicidad y la perfección.
