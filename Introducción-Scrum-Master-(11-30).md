@@ -84,4 +84,8 @@ En el anterior diagrama podemos comprender como podemos organizar tareas, sprint
 3.¿El éxito en los proyectos siempre está relacionado con el cumplimiento de fechas, costes, etc?
 
 * No, en la práctica puede verse que a veces los criterios del éxito no son siempre el cumplimiento de fechas, costes y funcionalidades preestablecidas. Por otra parte, también se cuestiona si en el desarrollo de software, como en otros trabajos basados en el conocimiento, se puede producir con patrones de procesos industriales.
+ 
+4.¿Cuales son las características principales de la ingeniería concurrente?
+* Emplea recursos propios de la gestión ágil, como el solapamiento de fases de desarrollo.
+* Se centra en la calidad de los procesos.
 
