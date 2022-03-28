@@ -48,6 +48,8 @@ Un Scrum se caracteriza por:
 
 **La ingeniería secuencial** o gestión predictiva, tiene como objetivo ofrecer resultados predecibles. Un proyecto exitoso desarrollará el producto previsto sin exceder el plazo ni los recursos. El tipo de desarrollo de la gestión predictiva es completo.
 
+**Gestión evolutiva:** es el conjunto de técnicas y prácticas empleadas para conducir la ejecución progresiva de un proyecto.
+
 **Documentación:** es la ciencia que consiste en documentar, y se encuentra identificada por el procesamiento de información que otorgará datos específicos sobre un tema determinado; de acuerdo a esto puede identificarse como una técnica instrumental y auxiliar, para lograr informar a numerosas personas sobre un tema
 
 **Scrum:** El origen de la palabra se encuentra en un ámbito muy alejado del de la gestión de
