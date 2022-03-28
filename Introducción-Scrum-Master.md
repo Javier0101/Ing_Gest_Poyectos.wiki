@@ -32,10 +32,10 @@ Los principales valores de la gestión ágil son la anticipación y la adaptaci�
 Resulta mucho más valiosa la capacidad de respuesta que la de seguimiento y aseguramiento de planes.
 
 
-El manifiesto ágil consta de 12 principios: que son por ejemplo satisfacer al cliente mediante la entrega temprana, trabajar juntos de forma cotidiana durante todo el proyecto cara a cara. También es importante el desarrollo sostenible, la simplicidad y la perfección.
+**El manifiesto ágil** consta de 12 principios: que son por ejemplo satisfacer al cliente mediante la entrega temprana, trabajar juntos de forma cotidiana durante todo el proyecto cara a cara. También es importante el desarrollo sostenible, la simplicidad y la perfección.
 
 
-El origen de scrum : Equipos autónomos y autogestionados y con una estrategia de desarrollo incremental , basa la calidad del resultado en el conocimiento tácito de las personas y su creatividad y Solapar las diferentes fases del desarrollo en vez de en forma de cascada
+**El origen de scrum :** Equipos autónomos y autogestionados y con una estrategia de desarrollo incremental , basa la calidad del resultado en el conocimiento tácito de las personas y su creatividad y Solapar las diferentes fases del desarrollo en vez de en forma de cascada
 Esta forma de trabajo surgió en empresas de productos tecnológicos y después 
 se empezaron a aplicar también a la industria del software.
 
