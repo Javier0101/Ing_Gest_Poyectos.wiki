@@ -57,11 +57,11 @@ proyectos: en el deporte. En rugby, «scrum» es el término que define a la for
 en la que ambos equipos, agazapados y atenazados entre sí, empujan para obtener el
 balón sin tocarlo con la mano.
 
-**Gestión predictiva:** un tipo de gestión que se centra en garantizar el cumplimiento de agendas y presupuestos.
+**Gestión predictiva:** es un tipo de gestión que se centra en garantizar el cumplimiento de agendas y presupuestos.
 
 **Gestión ágil:** forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
 
-**Conocimiento tácito:** se puede definir cómo el conocimiento que se utiliza de forma intuitiva e inconsciente, y que se adquiere mediante la propia experiencia. Se caracteriza por ser personal y contextual.
+**Conocimiento tácito:** es la parte del conocimiento que se utiliza de forma intuitiva e inconsciente, se adquiere mediante la propia experiencia. Se caracteriza por ser personal y contextual.
 
 # Gráficos y diagramas
 ![image](https://user-images.githubusercontent.com/100957157/160178048-014f079c-6d83-40e2-86fc-55fe8f6a2cb4.png)
