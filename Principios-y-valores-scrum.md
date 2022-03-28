@@ -19,6 +19,8 @@ Por otro lado, los valores pueden clasificarse en:
 
 
 # Conceptos
+**Asertividad:** habilidad social que poseen ciertos individuos de comunicar y defender sus propios derechos e ideas de manera adecuada y respetando las de los demás. La comunicación asertiva es una forma de expresar lo que se piensa o quiere de manera clara y respetuosa, considerando la existencia de otros puntos de vista y sin ser agresivo o pasivo. Dicha comunicación mejora la capacidad de expresión, facilita la comunicación y ayuda a resolver controversias.
+
 **Modelos de gestión:** técnicas que facilitan el desarrollo de ciertos principios de trabajo y valores de la organización, sin los cuales no se realizaría el a ni se llagaría a los objetivos establecidos
 
 **Flexibilidad:** capacidad para adaptarse con facilidad a las diversas circunstancias o para acomodar las normas a las distintas situaciones o necesidades; es decir, permite adaptar los conocimientos aprendidos a la realidad de cada empresa y proyecto
@@ -32,7 +34,7 @@ velocidad del equipo. Se suelen hacer tres estimaciones: pesimista, realista y o
 
 **Técnicas a prueba de errores:** técnicas que consisten en aplicar modos de trabajo que impiden la producción de errores.
 
-**Asertividad:** habilidad social que poseen ciertos individuos de comunicar y defender sus propios derechos e ideas de manera adecuada y respetando las de los demás. La comunicación asertiva es una forma de expresar lo que se piensa o quiere de manera clara y respetuosa, considerando la existencia de otros puntos de vista y sin ser agresivo o pasivo. Dicha comunicación mejora la capacidad de expresión, facilita la comunicación y ayuda a resolver controversias.
+
 
 
 # Gráficos
