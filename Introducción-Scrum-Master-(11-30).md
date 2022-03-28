@@ -61,6 +61,8 @@ balón sin tocarlo con la mano.
 
 **Gestión ágil:** forma iterativa de gestionar los proyectos de desarrollo de software que se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
 
+**Conocimiento tácito:** se puede definir cómo el conocimiento que se utiliza de forma intuitiva e inconsciente, y que se adquiere mediante la propia experiencia. Se caracteriza por ser personal y contextual.
+
 # Gráficos y diagramas
 ![image](https://user-images.githubusercontent.com/100957157/160178048-014f079c-6d83-40e2-86fc-55fe8f6a2cb4.png)
 A partir de este diagrama comprendemos los tres conceptos y los dos modelos de gestión de proyectos.
