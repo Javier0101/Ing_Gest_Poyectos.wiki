@@ -89,4 +89,4 @@ Se suelen utilizar para alcanzar conclusiones positivas desde el análisis de un
 2.  ¿Crees que es importante tener un equipo basado en la confianza y el respeto para la realización de un proyecto?
 - Sí, es verdaderamente importante que el equipo encargado de la realización tenga confianza (para poder compartir información con determinación y claridad) y respeto. A su vez, otro aspecto importante es que todos los integrantes del equipo trabajen de acuerdo a un propósito común.
 3.  En el el diagrama de pez, ¿Qué es lo que representa la línea horizontal principal y las ramificaciones que salen de ella?
-- La línea horizontal representa el problema general o tarea principal a realizar, y las ramificaciones que parten de ella son detalles y tareas más pequeñas que derivan del problema principal y que lo mejoran 
+- La línea horizontal representa el problema general o tarea principal a realizar, y las ramificaciones que parten de ella son detalles y tareas más pequeñas que derivan del problema principal y que lo mejoran (aportan información extra)
