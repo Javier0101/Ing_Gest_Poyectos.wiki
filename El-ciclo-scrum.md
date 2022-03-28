@@ -35,4 +35,5 @@ Otro más acerca de la tabla que se encuentra en el libro, que incluye un resume
 # Preguntas
 
 -¿Qué cuestiones tienen que tratarse en una reunión de planificación de un sprint? 
+
 En la reunión de planificación es necesario contestar a 3 preguntas fundamentales: ¿Por qué es valioso este Sprint?, la cual destermina cuál es el objetivo a cumplir en el Sprint; ¿Qué se puede hacer en el Sprint?, para poder refinar ciertos elementos de la pila que requieran de una mayor explicación; y ¿cómo se va a realizar el trabajo seleccionado?, para poder descomponer los elementos de la pila en diferentes tareas 
