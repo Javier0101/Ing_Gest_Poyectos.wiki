@@ -12,6 +12,10 @@ Nuestras principales fuentes bibliográficas son:
 
 "Liderazgo consciente" : https://www.agilealliance.org/latam-agile-community-development/liderazgo-consciente/  
 
+"¿Qué es un Scrum Master?" : https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1)  
+
+
+
 "Trabajo remoto" : https://www.agilealliance.org/agile2021/remote-work/  
 
 "Desafíos motivacionales de trabajo con respecto a la interfaz entre equipos ágiles y una organización no ágil" : https://www.agilealliance.org/resources/sessions/work-motivational-challenges-regarding-interface-between-agile-teams-and-a-non-agile-org/  
