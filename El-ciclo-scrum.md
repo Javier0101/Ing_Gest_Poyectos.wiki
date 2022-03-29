@@ -28,6 +28,7 @@ Retrospectiva del sprint: reunión que se produce al finalizar el sprint en la q
 # Gráficos
 Aquí se encuentra el único diagrama conceptual del libro, visto en forma de tabla, que explica los elementos de entrada en una reunión de planificación del sprint: 
 
+
 Algún diagrama conceptual acerca de los diferentes eventos que presenta un sprint, de Jerónimo palacios: 
 
 Otro más acerca de la tabla que se encuentra en el libro, que incluye un resumen gráfico de las 3 preguntas y entrada y salida de una reunión de planificación de un Sprint: 
