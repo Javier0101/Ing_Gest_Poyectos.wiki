@@ -15,15 +15,18 @@ El núcleo fundamental de la rutina de trabajo del método scrum es el sprint, u
 
 # Conceptos
 
-Sprint: pieza clave del método scrum a partir del cual se organiza el resto, siendo un periodo de trabajo con un objetivo en concreto en el proyecto, que junto con su constancia y duración fija mantienen un cierto ritmo de avance 
+**Sprint**: pieza clave del método scrum a partir del cual se organiza el resto, siendo un periodo de trabajo con un objetivo en concreto en el proyecto, que junto con su constancia y duración fija mantienen un cierto ritmo de avance 
 
-Scrum diario: reunión diaria corta en la que el grupo echa la vista atrás y evaluar la situación del proyecto y si avanza en el ritmo adecuado, y actuar lo antes posible en caso de algún impedimento 
+**Scrum diario**: reunión diaria corta en la que el grupo echa la vista atrás y evaluar la situación del proyecto y si avanza en el ritmo adecuado, y actuar lo antes posible en caso de algún impedimento 
 
-Reunión de planificación del sprint: reunión en la que se determina el objetivo del sprint y las tareas para conseguirlo, además de determinar el inicio de que Sprint 
+**Reunión de planificación del sprint**: reunión en la que se determina el objetivo del sprint y las tareas para conseguirlo, además de determinar el inicio de que Sprint 
 
-Revisión del sprint: inspección del incremento y la adaptación de la pila del producto en caso de que fuera necesario. 
+**Revisión del sprint**: inspección del incremento y la adaptación de la pila del producto en caso de que fuera necesario. 
 
-Retrospectiva del sprint: reunión que se produce al finalizar el sprint en la que el equipo crea un plan de mejoras y analizando su forma de trabajo, para que sea aplicado en el siguiente Sprint 
+**Retrospectiva del sprint**: reunión que se produce al finalizar el sprint en la que el equipo crea un plan de mejoras y analizando su forma de trabajo, para que sea aplicado en el siguiente Sprint 
+
+**Comprometidos**: aquellos trabajadores que intervienen _directamente_ en la construcción del producto o el desarrollo del servicio.
+**Implicados**: otras partes interesadas, tales como dirección, gerencia, comerciales, marketing... de forma _no tan directa_.
 
 # Gráficos
 Aquí se encuentra el único diagrama conceptual del libro, visto en forma de tabla, que explica los elementos de entrada en una reunión de planificación del sprint: 
@@ -37,9 +40,17 @@ Otro más acerca de la tabla que se encuentra en el libro, que incluye un resume
 
 ![image](https://user-images.githubusercontent.com/99986046/161227142-f1a99f0d-bc9f-4007-853c-085adbc37738.png)
 
+El ciclo iterativo en __scrum__ (artefactos):
+![image](https://user-images.githubusercontent.com/100436513/161267569-e287f246-a9ed-40e7-8b85-9a786b5bdbc6.png)
+
+
 
 # Preguntas
 
 -¿Qué cuestiones tienen que tratarse en una reunión de planificación de un sprint? 
 
-En la reunión de planificación es necesario contestar a 3 preguntas fundamentales: ¿Por qué es valioso este Sprint?, la cual determina cuál es el objetivo a cumplir en el Sprint; ¿Qué se puede hacer en el Sprint?, para poder refinar ciertos elementos de la pila que requieran de una mayor explicación; y ¿cómo se va a realizar el trabajo seleccionado?, para poder descomponer los elementos de la pila en diferentes tareas 
+-En la reunión de planificación es necesario contestar a 3 preguntas fundamentales: ¿Por qué es valioso este Sprint?, la cual determina cuál es el 
+ objetivo a cumplir en el Sprint; ¿Qué se puede hacer en el Sprint?, para poder refinar ciertos elementos de la pila que requieran de una mayor 
+ explicación; y ¿cómo se va a realizar el trabajo seleccionado?, para poder descomponer los elementos de la pila en diferentes tareas 
+
+- ¿Cuál es la diferencia principal entre en un comprometido y un implicado en cuanto a términos del método scrum se refiere?
