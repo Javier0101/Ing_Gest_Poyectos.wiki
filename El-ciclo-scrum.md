@@ -10,10 +10,10 @@ Los componentes del ciclo estándar de scrum son:
 * **Pila del producto**: Prioriza los requisitos del _cliente_.
 * **Pila del sprint**: Prioriza los requisitos desde el punto de vista de los desarrolladores.
 * **Incremento**: Resultado de cada sprint.
-##Eventos:
+## Eventos:
 El núcleo fundamental de la rutina de trabajo del método scrum es el sprint, un periodo de tiempo dedicado a un objetivo en concreto y con ciertas tareas a cumplir para lograrlo, el cual posee diferentes etapas de reunión de grupo, siendo una de las más importantes la reunión de planificación, que en caso de haber scrum master deberá garantizar. Esta se divide en dos partes y tiene como finalidad responder a tres preguntas fundamentales: ¿Por qué es valioso este Sprint?, ¿Qué se puede hacer en el Sprint?, ¿cómo se va a realizar el trabajo seleccionado?; para determinar el objetivo y explicación y organización de tareas del Sprint a tratar.
 El Scrum diario es una reunión al inicio de la jornada empleada para discutir lo que se trabajará ese día.  Al acabar un sprint se realizará una revisión para aportar retroalimentación del proyecto y una retrospectiva para analizar cómo se ha trabajado. 
-##Medición y estimación Ágil
+## Medición y estimación Ágil
 Para la medición del tiempo ágil, usada para la estimación del trabajo, hay que tener en cuenta dos aspectos, el primero es que siempre se mide el tiempo que queda para acabar y no el ya trabajado y, segundo, usar unidades relativas, los llamados puntos de historia que miden el tiempo por comparaciones. Al tener nuestro tiempo final, podremos hacer estimaciones comparando el tiempo real y el ideal. 
 
 # Conceptos
